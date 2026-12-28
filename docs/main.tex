@@ -1,0 +1,148 @@
+\documentclass[11pt,a4paper]{report}
+
+% Codifica e lingua
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+
+% Font e microtipografia
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% Margini e spaziatura paragrafi
+\usepackage[a4paper, top=2.4cm, bottom=2.4cm, left=2.4cm, right=2.4cm]{geometry}
+\usepackage{parskip}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+
+% Tabelle e didascalie
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf, skip=6pt}
+
+% Elenchi compatti
+\usepackage{enumitem}
+\setlist{itemsep=2pt, parsep=0pt, topsep=3pt, leftmargin=1.5em}
+
+% Colori e box breakable
+\usepackage{xcolor}
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{slate}{HTML}{4A607A}
+\definecolor{boxbg}{HTML}{F5F7FA}
+\definecolor{lightbg}{HTML}{F9FAFC}
+
+\usepackage[most]{tcolorbox}
+
+\newtcolorbox{concettochiave}[1]{%
+  breakable,
+  enhanced,
+  colback=boxbg,
+  colframe=navy,
+  boxrule=0pt,
+  leftrule=3pt,
+  arc=0pt,
+  outer arc=0pt,
+  left=8pt,
+  right=8pt,
+  top=6pt,
+  bottom=6pt,
+  toptitle=4pt,
+  bottomtitle=2pt,
+  fonttitle=\bfseries\small\color{navy},
+  colbacktitle=boxbg,
+  attach title to upper={\par\smallskip},
+  title={#1},
+  before skip=8pt,
+  after skip=8pt
+}
+
+\newtcolorbox{approfondimento}[1]{%
+  breakable,
+  enhanced,
+  colback=lightbg,
+  colframe=slate,
+  boxrule=0.5pt,
+  leftrule=2.5pt,
+  arc=1pt,
+  left=8pt,
+  right=8pt,
+  top=6pt,
+  bottom=6pt,
+  toptitle=4pt,
+  bottomtitle=2pt,
+  fonttitle=\bfseries\small\color{slate},
+  colbacktitle=lightbg,
+  attach title to upper={\par\smallskip},
+  title={#1},
+  before skip=8pt,
+  after skip=8pt
+}
+
+% Intestazioni di capitolo e sezione compatte
+\usepackage{titlesec}
+\titleformat{\chapter}[hang]
+  {\normalfont\huge\bfseries\color{navy}}
+  {\thechapter.\quad}{0pt}{}
+\titlespacing*{\chapter}{0pt}{-10pt}{14pt}
+
+\titleformat{\section}
+  {\normalfont\large\bfseries\color{navy}}
+  {\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+
+\titleformat{\subsection}
+  {\normalfont\normalsize\bfseries\color{slate}}
+  {\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+
+% Intestazioni e piè di pagina
+\usepackage{fancyhdr}
+\setlength{\headheight}{22pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape\nouppercase{\leftmark}}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{slate!50}\leaders\hrule height \headrulewidth\hfill}}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% Profondità numerazione e indice
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+
+% Hyperref per ultimo
+\usepackage[colorlinks=true, linkcolor=navy, urlcolor=navy, citecolor=navy]{hyperref}
+
+\begin{document}
+\pagenumbering{roman}
+\hypersetup{pageanchor=false}
+\title{\textbf{Corporate Governance \\ Informatica per il management}}
+\author{Sintesi del manuale}
+\date{}
+\maketitle
+\hypersetup{pageanchor=true}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+
+\input{ch01.tex}
+\input{ch02a.tex}
+\input{ch02b.tex}
+\input{ch03.tex}
+\input{ch04a.tex}
+\input{ch04b.tex}
+\input{ch05a.tex}
+\input{ch05b.tex}
+\input{ch06.tex}
+\input{ch07a.tex}
+\input{ch07b.tex}
+\input{ch08a.tex}
+\input{ch08b.tex}
+
+\end{document}

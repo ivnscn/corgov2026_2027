@@ -1,0 +1,40 @@
+budget_riassunto:
+  - blocco: ch01
+    contenuto: "Cap. 1 intero"
+    target_riassunto: "~6-7 p."
+  - blocco: ch02a
+    contenuto: "Cap. 2 (Intro-2.2)"
+    target_riassunto: "~4-5 p."
+  - blocco: ch02b
+    contenuto: "Cap. 2 (par. 2.3)"
+    target_riassunto: "~4 p."
+  - blocco: ch03
+    contenuto: "Cap. 3 intero"
+    target_riassunto: "~6 p."
+  - blocco: ch04a
+    contenuto: "Cap. 4 (Intro-4.2)"
+    target_riassunto: "~5 p."
+  - blocco: ch04b
+    contenuto: "Cap. 4 (par. 4.3)"
+    target_riassunto: "~3-4 p."
+  - blocco: ch05a
+    contenuto: "Cap. 5 (Intro-5.1)"
+    target_riassunto: "~7 p."
+  - blocco: ch05b
+    contenuto: "Cap. 5 (par. 5.2)"
+    target_riassunto: "~3-4 p."
+  - blocco: ch06
+    contenuto: "Cap. 6 intero"
+    target_riassunto: "~7-8 p."
+  - blocco: ch07a
+    contenuto: "Cap. 7 (Intro-7.2)"
+    target_riassunto: "~6 p."
+  - blocco: ch07b
+    contenuto: "Cap. 7 (par. 7.3-7.4)"
+    target_riassunto: "~3-4 p."
+  - blocco: ch08a
+    contenuto: "Cap. 8 (Intro-8.4)"
+    target_riassunto: "~4-5 p."
+  - blocco: ch08b
+    contenuto: "Cap. 8 (par. 8.5-8.7)"
+    target_riassunto: "~4 p."

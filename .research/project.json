@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "projectId": "a59aedc8-a52e-4f91-b118-7b12b1dc082c",
+  "name": "RiassuntoLibro",
+  "rootDocuments": [
+    {
+      "path": "docs/main.tex",
+      "name": "Main paper",
+      "isDefault": true
+    }
+  ],
+  "primaryBibliography": "docs/references.bib",
+  "trusted": false,
+  "engine": "pdf",
+  "venue": "blank",
+  "wordBudget": null,
+  "pageBudget": null,
+  "spellingWords": []
+}
